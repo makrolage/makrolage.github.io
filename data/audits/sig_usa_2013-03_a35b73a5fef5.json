@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-12-08T02:29:01.476642Z",
+  "breadth": 0.666667,
+  "candidate_state": "NEUTRAL",
+  "code_version": "0.1.0",
+  "component_contributions": [
+    {
+      "contribution": 0.153483,
+      "effective_weight": 0.4,
+      "id": 13207,
+      "indicator_score": 0.383707,
+      "label": "CLI USA",
+      "original_weight": 0.4,
+      "raw_value": null,
+      "run_id": "sig_usa_2013-03_a35b73a5fef5",
+      "series_id": "oecd_cli_usa",
+      "sigma_level": 1.435873,
+      "sigma_momentum": 0.66407,
+      "vintage_id": "sha256:dbdf8cf00eba205817c0c846d70ec806e5b696658dba18eeddf23d9823d4ed9c"
+    },
+    {
+      "contribution": 0.028608,
+      "effective_weight": 0.3,
+      "id": 13208,
+      "indicator_score": 0.095359,
+      "label": "Business confidence USA",
+      "original_weight": 0.3,
+      "raw_value": null,
+      "run_id": "sig_usa_2013-03_a35b73a5fef5",
+      "series_id": "oecd_bci_usa",
+      "sigma_level": 1.153082,
+      "sigma_momentum": 0.7045,
+      "vintage_id": "sha256:131a6b4a436b0a08d9a9d561bc0ba3c2d6e272b53d5d09d0333f1d107661cc84"
+    },
+    {
+      "contribution": -0.057968,
+      "effective_weight": 0.3,
+      "id": 13209,
+      "indicator_score": -0.193225,
+      "label": "Consumer confidence USA",
+      "original_weight": 0.3,
+      "raw_value": null,
+      "run_id": "sig_usa_2013-03_a35b73a5fef5",
+      "series_id": "oecd_cci_usa",
+      "sigma_level": 1.514544,
+      "sigma_momentum": 0.49985,
+      "vintage_id": "sha256:c045b79afdec5b03042a562dc7139c5144e9bbc013ceed5561d148182691d283"
+    }
+  ],
+  "confirmation_count": 8,
+  "created_at": "2026-12-08T02:29:01.476642Z",
+  "data_mode": "LATEST_VINTAGE_SIMULATION",
+  "domain_id": "usa",
+  "engine_version": "2.0.0",
+  "explanation": "Kompositscore 0.12; tremånadersmomentum stiger. Bredden är 67%.",
+  "momentum": 0.305271,
+  "period": "2013-03",
+  "policy": {
+    "id": "illustrative_standard",
+    "targets": {
+      "DEFENSIVE": 25,
+      "NEUTRAL": 50,
+      "OVERHEATED": 60,
+      "RE_ENTRY": 80,
+      "RISK_OFF": 0,
+      "RISK_ON": 80
+    },
+    "unavailable_ttl": 2,
+    "version": "1.0.0"
+  },
+  "policy_target": 50,
+  "profile_id": "usa_bas",
+  "profile_version": "2.0.0",
+  "quality_status": "CURRENT",
+  "run_id": "sig_usa_2013-03_a35b73a5fef5",
+  "score": 0.124123,
+  "score_change": 0.075753,
+  "state": "NEUTRAL",
+  "synthesis_contributions": [],
+  "warnings": []
+}

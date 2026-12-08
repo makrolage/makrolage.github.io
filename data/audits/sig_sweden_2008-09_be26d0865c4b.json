@@ -7,7 +7,7 @@
     {
       "contribution": 0.030846,
       "effective_weight": 0.08,
-      "id": 11889,
+      "id": 11907,
       "indicator_score": 0.385575,
       "label": "Byggverksamhet",
       "original_weight": 0.08,
@@ -21,7 +21,7 @@
     {
       "contribution": -0.066346,
       "effective_weight": 0.08,
-      "id": 11892,
+      "id": 11910,
       "indicator_score": -0.829328,
       "label": "Hushåll",
       "original_weight": 0.08,
@@ -35,7 +35,7 @@
     {
       "contribution": -0.085497,
       "effective_weight": 0.08,
-      "id": 11888,
+      "id": 11906,
       "indicator_score": -1.068709,
       "label": "Tillverkningsindustri",
       "original_weight": 0.08,
@@ -49,7 +49,7 @@
     {
       "contribution": -0.08624,
       "effective_weight": 0.08,
-      "id": 11891,
+      "id": 11909,
       "indicator_score": -1.078001,
       "label": "Tjänstesektorn",
       "original_weight": 0.08,
@@ -63,7 +63,7 @@
     {
       "contribution": -0.128169,
       "effective_weight": 0.08,
-      "id": 11890,
+      "id": 11908,
       "indicator_score": -1.602118,
       "label": "Handel",
       "original_weight": 0.08,
@@ -77,7 +77,7 @@
     {
       "contribution": -0.754893,
       "effective_weight": 0.6,
-      "id": 11887,
+      "id": 11905,
       "indicator_score": -1.258154,
       "label": "Barometerindikatorn",
       "original_weight": 0.6,

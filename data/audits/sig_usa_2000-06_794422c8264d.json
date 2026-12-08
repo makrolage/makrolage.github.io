@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-12-08T02:29:01.476642Z",
+  "breadth": 0.666667,
+  "candidate_state": "NEUTRAL",
+  "code_version": "0.1.0",
+  "component_contributions": [
+    {
+      "contribution": 0.173535,
+      "effective_weight": 0.3,
+      "id": 9537,
+      "indicator_score": 0.57845,
+      "label": "Consumer confidence USA",
+      "original_weight": 0.3,
+      "raw_value": null,
+      "run_id": "sig_usa_2000-06_794422c8264d",
+      "series_id": "oecd_cci_usa",
+      "sigma_level": 1.853823,
+      "sigma_momentum": 0.276811,
+      "vintage_id": "sha256:c045b79afdec5b03042a562dc7139c5144e9bbc013ceed5561d148182691d283"
+    },
+    {
+      "contribution": 0.036471,
+      "effective_weight": 0.4,
+      "id": 9535,
+      "indicator_score": 0.091179,
+      "label": "CLI USA",
+      "original_weight": 0.4,
+      "raw_value": null,
+      "run_id": "sig_usa_2000-06_794422c8264d",
+      "series_id": "oecd_cli_usa",
+      "sigma_level": 0.877083,
+      "sigma_momentum": 0.382372,
+      "vintage_id": "sha256:dbdf8cf00eba205817c0c846d70ec806e5b696658dba18eeddf23d9823d4ed9c"
+    },
+    {
+      "contribution": -0.186425,
+      "effective_weight": 0.3,
+      "id": 9536,
+      "indicator_score": -0.621415,
+      "label": "Business confidence USA",
+      "original_weight": 0.3,
+      "raw_value": null,
+      "run_id": "sig_usa_2000-06_794422c8264d",
+      "series_id": "oecd_bci_usa",
+      "sigma_level": 0.776311,
+      "sigma_momentum": 0.513648,
+      "vintage_id": "sha256:131a6b4a436b0a08d9a9d561bc0ba3c2d6e272b53d5d09d0333f1d107661cc84"
+    }
+  ],
+  "confirmation_count": 3,
+  "created_at": "2026-12-08T02:29:01.476642Z",
+  "data_mode": "LATEST_VINTAGE_SIMULATION",
+  "domain_id": "usa",
+  "engine_version": "2.0.0",
+  "explanation": "Kompositscore 0.02; tremånadersmomentum faller. Bredden är 67%.",
+  "momentum": -0.401077,
+  "period": "2000-06",
+  "policy": {
+    "id": "illustrative_standard",
+    "targets": {
+      "DEFENSIVE": 25,
+      "NEUTRAL": 50,
+      "OVERHEATED": 60,
+      "RE_ENTRY": 80,
+      "RISK_OFF": 0,
+      "RISK_ON": 80
+    },
+    "unavailable_ttl": 2,
+    "version": "1.0.0"
+  },
+  "policy_target": 50,
+  "profile_id": "usa_bas",
+  "profile_version": "2.0.0",
+  "quality_status": "CURRENT",
+  "run_id": "sig_usa_2000-06_794422c8264d",
+  "score": 0.023582,
+  "score_change": -0.136504,
+  "state": "NEUTRAL",
+  "synthesis_contributions": [],
+  "warnings": []
+}

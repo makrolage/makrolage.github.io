@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-12-08T02:29:01.476642Z",
+  "breadth": 1.0,
+  "candidate_state": "RISK_ON",
+  "code_version": "0.1.0",
+  "component_contributions": [
+    {
+      "contribution": 0.273204,
+      "effective_weight": 0.3,
+      "id": 14337,
+      "indicator_score": 0.91068,
+      "label": "Consumer confidence USA",
+      "original_weight": 0.3,
+      "raw_value": null,
+      "run_id": "sig_usa_2017-02_92c3eea222a7",
+      "series_id": "oecd_cci_usa",
+      "sigma_level": 1.406945,
+      "sigma_momentum": 0.486222,
+      "vintage_id": "sha256:c045b79afdec5b03042a562dc7139c5144e9bbc013ceed5561d148182691d283"
+    },
+    {
+      "contribution": 0.266077,
+      "effective_weight": 0.3,
+      "id": 14336,
+      "indicator_score": 0.886923,
+      "label": "Business confidence USA",
+      "original_weight": 0.3,
+      "raw_value": null,
+      "run_id": "sig_usa_2017-02_92c3eea222a7",
+      "series_id": "oecd_bci_usa",
+      "sigma_level": 1.069304,
+      "sigma_momentum": 0.662529,
+      "vintage_id": "sha256:131a6b4a436b0a08d9a9d561bc0ba3c2d6e272b53d5d09d0333f1d107661cc84"
+    },
+    {
+      "contribution": 0.067562,
+      "effective_weight": 0.4,
+      "id": 14335,
+      "indicator_score": 0.168906,
+      "label": "CLI USA",
+      "original_weight": 0.4,
+      "raw_value": null,
+      "run_id": "sig_usa_2017-02_92c3eea222a7",
+      "series_id": "oecd_cli_usa",
+      "sigma_level": 1.335855,
+      "sigma_momentum": 0.611837,
+      "vintage_id": "sha256:dbdf8cf00eba205817c0c846d70ec806e5b696658dba18eeddf23d9823d4ed9c"
+    }
+  ],
+  "confirmation_count": 3,
+  "created_at": "2026-12-08T02:29:01.476642Z",
+  "data_mode": "LATEST_VINTAGE_SIMULATION",
+  "domain_id": "usa",
+  "engine_version": "2.0.0",
+  "explanation": "Kompositscore 0.61; tremånadersmomentum stiger. Bredden är 100%.",
+  "momentum": 0.49925,
+  "period": "2017-02",
+  "policy": {
+    "id": "illustrative_standard",
+    "targets": {
+      "DEFENSIVE": 25,
+      "NEUTRAL": 50,
+      "OVERHEATED": 60,
+      "RE_ENTRY": 80,
+      "RISK_OFF": 0,
+      "RISK_ON": 80
+    },
+    "unavailable_ttl": 2,
+    "version": "1.0.0"
+  },
+  "policy_target": 80,
+  "profile_id": "usa_bas",
+  "profile_version": "2.0.0",
+  "quality_status": "CURRENT",
+  "run_id": "sig_usa_2017-02_92c3eea222a7",
+  "score": 0.606843,
+  "score_change": -0.062214,
+  "state": "RISK_ON",
+  "synthesis_contributions": [],
+  "warnings": []
+}
