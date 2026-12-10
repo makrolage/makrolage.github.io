@@ -3,18 +3,18 @@
     "failed_fetches": 25,
     "observation_vintages": 47472,
     "raw_artifacts": 96,
-    "successful_fetches": 3015,
-    "unchanged_fetches": 2937
+    "successful_fetches": 3034,
+    "unchanged_fetches": 2956
   },
-  "data_verified_at": "2026-12-09T01:51:18.419607Z",
+  "data_verified_at": "2026-12-10T03:30:41.226074Z",
   "freshness_policy": "Snapshot expires after 96 hours, including weekends; source periods are separate.",
-  "generated_at": "2026-12-09T01:52:53.303348Z",
+  "generated_at": "2026-12-10T03:33:24.645834Z",
   "mode": "STATIC_SNAPSHOT",
   "notice": "Analysstöd; inte individuell finansiell rådgivning.",
   "public_data": "derived_only",
   "schema_version": "2.2.0",
   "signal_engine_version": "2.0.0",
-  "snapshot_sha256": "140ab2d15ef794c6d8579c934421b022981926ef8aa9df3fd52863ab0864a237",
+  "snapshot_sha256": "aa1732c17244c1b3819db7b6b95caaa4849d94bca1d28d8da91621327b2e7f90",
   "tda_quality_status": null,
-  "valid_until": "2026-12-13T01:52:53.303348Z"
+  "valid_until": "2026-12-14T03:33:24.645834Z"
 }
