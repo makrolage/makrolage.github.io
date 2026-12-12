@@ -244947,7 +244947,7 @@
         "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR9999__NR9999A/NR9999ENS2010BNPIndN/",
         "status": "CURRENT",
         "unit": "% mot föregående månad",
-        "verified_at": "2026-12-12T06:04:28.619551Z",
+        "verified_at": "2026-12-12T08:13:49.194534Z",
         "vintage_id": "a721df9e7da810fa281d97877e0ad368a3a6bea0420ee3914903bced9d7e9e00"
       },
       {
@@ -244977,7 +244977,7 @@
         "source_url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ads",
         "status": "CURRENT",
         "unit": "index, genomsnitt 0",
-        "verified_at": "2026-12-12T06:04:30.025066Z",
+        "verified_at": "2026-12-12T08:13:50.691399Z",
         "vintage_id": "6efb717af754fbcda31349b2fdbb0b5f55ddb0f538415c4e4f9ff7c1233cbb87"
       },
       {
@@ -245007,7 +245007,7 @@
         "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
         "status": "CURRENT",
         "unit": "index, genomsnitt 0",
-        "verified_at": "2026-12-12T06:04:30.438508Z",
+        "verified_at": "2026-12-12T08:13:51.202575Z",
         "vintage_id": "bfe489507dfe614e09935dfa624542cc3583bb741c020bb57c2ad65415fbc8f1"
       },
       {
@@ -245037,7 +245037,7 @@
         "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
         "status": "CURRENT",
         "unit": "justerat index",
-        "verified_at": "2026-12-12T06:04:30.438508Z",
+        "verified_at": "2026-12-12T08:13:51.202575Z",
         "vintage_id": "bfe489507dfe614e09935dfa624542cc3583bb741c020bb57c2ad65415fbc8f1"
       },
       {
@@ -245069,14 +245069,14 @@
         "source_url": "https://www.scb.se/PR0101",
         "status": "CURRENT",
         "unit": "% mot samma månad föregående år",
-        "verified_at": "2026-12-12T06:04:32.343103Z",
+        "verified_at": "2026-12-12T08:13:53.045320Z",
         "vintage_id": "8f3c8e8cfa4b93b468cc2302f7ef440560892589c35285f4c3e6f9cb0e01ddba"
       },
       {
-        "age_days": 2,
-        "change": -0.20599999999999996,
+        "age_days": 1,
+        "change": -0.20800000000000018,
         "change_unit": "procentenheter",
-        "compare_period": "2026-11-12",
+        "compare_period": "2026-11-13",
         "dimension": "Ränta och valuta",
         "error": null,
         "first_collection": false,
@@ -245086,8 +245086,8 @@
         "lag": 28,
         "last_attempt_status": "OK",
         "latest": {
-          "period": "2026-12-10",
-          "value": 2.869
+          "period": "2026-12-11",
+          "value": 2.867
         },
         "level": "Statsobligationsränta med tio års löptid",
         "level_text": "Statsobligationsränta med tio års löptid",
@@ -245099,8 +245099,8 @@
         "source_url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/",
         "status": "CURRENT",
         "unit": "%",
-        "verified_at": "2026-12-12T06:04:33.601978Z",
-        "vintage_id": "15002d0d9aca134cae518d1947cf51f5f8eac423df22b529827172cb6aa79857"
+        "verified_at": "2026-12-12T08:13:54.413768Z",
+        "vintage_id": "e008806d145e29dc3ed14cb33f1ad32d45d5e34a2ca6e124452c533376922f85"
       },
       {
         "age_days": 1,
@@ -245114,7 +245114,7 @@
         "id": "sweden_fx",
         "label": "Sverige · EUR/SEK",
         "lag": 28,
-        "last_attempt_status": "OK",
+        "last_attempt_status": "UNCHANGED",
         "latest": {
           "period": "2026-12-11",
           "value": 11.2785
@@ -245122,14 +245122,14 @@
         "level": "Högre kurs betyder svagare krona mot euron",
         "level_text": "Högre kurs betyder svagare krona mot euron",
         "max_age_days": 7,
-        "new_observations": 1,
+        "new_observations": 0,
         "note": "Indikativ valutakurs, inte transaktionskurs. Förändringen är Makroläges egen beräkning. Kronans rörelse har olika betydelse för olika sektorer.",
         "provider": "Sveriges riksbank",
         "revised_observations": 0,
         "source_url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/",
         "status": "CURRENT",
         "unit": "SEK per EUR",
-        "verified_at": "2026-12-12T06:04:34.564434Z",
+        "verified_at": "2026-12-12T08:13:55.548705Z",
         "vintage_id": "72eb40f90972de42e29e1d63395a85d31417cf87840a04ba6be2c9810de04768"
       },
       {
@@ -245143,7 +245143,7 @@
         "id": "euro_stress",
         "label": "Euroområdet · NEW CISS",
         "lag": 28,
-        "last_attempt_status": "OK",
+        "last_attempt_status": "UNCHANGED",
         "latest": {
           "period": "2026-12-10",
           "value": 0.015515333653500466
@@ -245151,14 +245151,14 @@
         "level": "Högre index betyder mer finansiell stress",
         "level_text": "Högre index betyder mer finansiell stress",
         "max_age_days": 7,
-        "new_observations": 1,
+        "new_observations": 0,
         "note": "ECB:s nya CISS-metod. Nivån är inte en sannolikhet. Serien blandas inte med den äldre CISS-serien.",
         "provider": "Europeiska centralbanken",
-        "revised_observations": 2,
+        "revised_observations": 0,
         "source_url": "https://data.ecb.europa.eu/data/datasets/CISS",
         "status": "CURRENT",
         "unit": "index 0–1",
-        "verified_at": "2026-12-12T06:04:36.718996Z",
+        "verified_at": "2026-12-12T08:13:57.387720Z",
         "vintage_id": "fcea8366a469feefed77618fcc06d7bf03379eaeb0101940c9fa09f3f76ac801"
       },
       {
@@ -245192,7 +245192,7 @@
         "vintage_id": "98aad77bbc4cedfe4c1c700531324b03f2c677d793e2d5e5fddeae92f61009ae"
       }
     ],
-    "generated_at": "2026-12-12T06:05:53.791958Z",
+    "generated_at": "2026-12-12T08:15:47.681734Z",
     "mode": "DESCRIPTIVE_LATEST_VINTAGE",
     "version": "context@1.0.1"
   },
@@ -245346,20 +245346,20 @@
       "failed_fetches": 25,
       "observation_vintages": 47472,
       "raw_artifacts": 96,
-      "successful_fetches": 3110,
-      "unchanged_fetches": 3032
+      "successful_fetches": 3129,
+      "unchanged_fetches": 3051
     },
-    "data_verified_at": "2026-12-12T06:03:53.956790Z",
+    "data_verified_at": "2026-12-12T08:13:21.469476Z",
     "freshness_policy": "Snapshot expires after 96 hours, including weekends; source periods are separate.",
-    "generated_at": "2026-12-12T06:05:53.791958Z",
+    "generated_at": "2026-12-12T08:15:47.681734Z",
     "mode": "STATIC_SNAPSHOT",
     "notice": "Analysstöd; inte individuell finansiell rådgivning.",
     "public_data": "derived_only",
     "schema_version": "2.2.0",
     "signal_engine_version": "2.0.0",
-    "snapshot_sha256": "012fd9185f9f05675485468255e0f433a870e34984561382cf168860408ddae5",
+    "snapshot_sha256": "48a1a16315749dca748b02b82faf0ee1f7d802a10c4ad5803872d9fbfa9d7caf",
     "tda_quality_status": null,
-    "valid_until": "2026-12-16T06:05:53.791958Z"
+    "valid_until": "2026-12-16T08:15:47.681734Z"
   },
   "policy": {
     "id": "illustrative_standard",
@@ -400327,7 +400327,7 @@
   "structure_research": {
     "affects_synthesis": false,
     "data_age_days": 43,
-    "generated_at": "2026-12-12T06:05:53.791958Z",
+    "generated_at": "2026-12-12T08:15:47.681734Z",
     "last_attempt_status": "OK",
     "latest": {
       "affects_synthesis": false,
