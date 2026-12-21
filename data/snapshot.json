@@ -244921,7 +244921,7 @@
     "cards": [
       {
         "above": "BNP ökade under månaden",
-        "age_days": 48,
+        "age_days": 51,
         "below": "BNP minskade under månaden",
         "change": 0.29999999999999993,
         "change_unit": "procentenheter",
@@ -244947,12 +244947,12 @@
         "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR9999__NR9999A/NR9999ENS2010BNPIndN/",
         "status": "CURRENT",
         "unit": "% mot föregående månad",
-        "verified_at": "2026-12-18T20:32:16.358452Z",
+        "verified_at": "2026-12-21T21:15:48.284108Z",
         "vintage_id": "a721df9e7da810fa281d97877e0ad368a3a6bea0420ee3914903bced9d7e9e00"
       },
       {
         "above": "Aktivitet över historiskt genomsnitt",
-        "age_days": 6,
+        "age_days": 9,
         "below": "Aktivitet under historiskt genomsnitt",
         "change": 0.22416590917311618,
         "compare_period": "2026-11-14",
@@ -244977,12 +244977,12 @@
         "source_url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ads",
         "status": "CURRENT",
         "unit": "index, genomsnitt 0",
-        "verified_at": "2026-12-18T20:32:18.173063Z",
+        "verified_at": "2026-12-21T21:15:49.750316Z",
         "vintage_id": "3f1234e2bc10dfaea697f4cc259f3d059f94ac46d584cd1e7e236ab893de835d"
       },
       {
         "above": "Stramare än genomsnittet",
-        "age_days": 7,
+        "age_days": 10,
         "below": "Lättare än genomsnittet",
         "change": 0.0,
         "compare_period": "2026-11-13",
@@ -245007,12 +245007,12 @@
         "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
         "status": "CURRENT",
         "unit": "index, genomsnitt 0",
-        "verified_at": "2026-12-18T20:32:18.805608Z",
+        "verified_at": "2026-12-21T21:15:50.088342Z",
         "vintage_id": "fbcbdedad5e23b7c678b4a61ea49735d68518b2a3679d9380c38d952f47b7c91"
       },
       {
         "above": "Stramare än väntat givet ekonomin",
-        "age_days": 7,
+        "age_days": 10,
         "below": "Lättare än väntat givet ekonomin",
         "change": 0.0030000000000000027,
         "compare_period": "2026-11-13",
@@ -245037,12 +245037,12 @@
         "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
         "status": "CURRENT",
         "unit": "justerat index",
-        "verified_at": "2026-12-18T20:32:18.805608Z",
+        "verified_at": "2026-12-21T21:15:50.088342Z",
         "vintage_id": "fbcbdedad5e23b7c678b4a61ea49735d68518b2a3679d9380c38d952f47b7c91"
       },
       {
         "above": "Inflation över 2 procent",
-        "age_days": 18,
+        "age_days": 21,
         "below": "Inflation under 2 procent",
         "change": 0.7999999999999998,
         "change_unit": "procentenheter",
@@ -245069,14 +245069,14 @@
         "source_url": "https://www.scb.se/PR0101",
         "status": "CURRENT",
         "unit": "% mot samma månad föregående år",
-        "verified_at": "2026-12-18T20:32:20.845259Z",
+        "verified_at": "2026-12-21T21:15:52.389386Z",
         "vintage_id": "8f3c8e8cfa4b93b468cc2302f7ef440560892589c35285f4c3e6f9cb0e01ddba"
       },
       {
-        "age_days": 1,
-        "change": -0.18100000000000005,
+        "age_days": 3,
+        "change": -0.06099999999999994,
         "change_unit": "procentenheter",
-        "compare_period": "2026-11-19",
+        "compare_period": "2026-11-20",
         "dimension": "Ränta och valuta",
         "error": null,
         "first_collection": false,
@@ -245084,29 +245084,29 @@
         "id": "sweden_yield",
         "label": "Sverige · tioårsränta",
         "lag": 28,
-        "last_attempt_status": "UNCHANGED",
+        "last_attempt_status": "OK",
         "latest": {
-          "period": "2026-12-17",
-          "value": 2.932
+          "period": "2026-12-18",
+          "value": 2.943
         },
         "level": "Statsobligationsränta med tio års löptid",
         "level_text": "Statsobligationsränta med tio års löptid",
         "max_age_days": 7,
-        "new_observations": 0,
+        "new_observations": 1,
         "note": "Visar räntenivå och egen beräkning av förändringen, inte obligationsavkastning. En högre ränta har flera möjliga orsaker.",
         "provider": "Sveriges riksbank (underliggande räntedata: Refinitiv)",
         "revised_observations": 0,
         "source_url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/",
         "status": "CURRENT",
         "unit": "%",
-        "verified_at": "2026-12-18T20:32:22.238806Z",
-        "vintage_id": "059d351664f1114c936f9a73ac647d10c1793573333ab598bd4e941a9734b0b6"
+        "verified_at": "2026-12-21T21:15:53.343887Z",
+        "vintage_id": "2dc630f0e7e2a6fdf2dbaac62453659fdce81357e68332d5b66115d0152c16d6"
       },
       {
         "age_days": 0,
-        "change": 0.07049999999999912,
+        "change": 0.008999999999998565,
         "change_unit": "SEK",
-        "compare_period": "2026-11-20",
+        "compare_period": "2026-11-23",
         "dimension": "Ränta och valuta",
         "error": null,
         "first_collection": false,
@@ -245114,28 +245114,28 @@
         "id": "sweden_fx",
         "label": "Sverige · EUR/SEK",
         "lag": 28,
-        "last_attempt_status": "UNCHANGED",
+        "last_attempt_status": "OK",
         "latest": {
-          "period": "2026-12-18",
-          "value": 11.283
+          "period": "2026-12-21",
+          "value": 11.2465
         },
         "level": "Högre kurs betyder svagare krona mot euron",
         "level_text": "Högre kurs betyder svagare krona mot euron",
         "max_age_days": 7,
-        "new_observations": 0,
+        "new_observations": 1,
         "note": "Indikativ valutakurs, inte transaktionskurs. Förändringen är Makroläges egen beräkning. Kronans rörelse har olika betydelse för olika sektorer.",
         "provider": "Sveriges riksbank",
         "revised_observations": 0,
         "source_url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/",
         "status": "CURRENT",
         "unit": "SEK per EUR",
-        "verified_at": "2026-12-18T20:32:23.452263Z",
-        "vintage_id": "7373ad78384db13ae692d64b6dc5c63f5499559b98a6d8bfe2c2732c9780f9b9"
+        "verified_at": "2026-12-21T21:15:54.120706Z",
+        "vintage_id": "cc9d1037583effcdb76a7d1b56a63280790584ee2c2ac950f0ebff310292aeda"
       },
       {
-        "age_days": 1,
-        "change": 0.005821891362203072,
-        "compare_period": "2026-11-19",
+        "age_days": 3,
+        "change": -0.00787007111677995,
+        "compare_period": "2026-11-20",
         "dimension": "Finansiell stress",
         "error": null,
         "first_collection": false,
@@ -245143,27 +245143,27 @@
         "id": "euro_stress",
         "label": "Euroområdet · NEW CISS",
         "lag": 28,
-        "last_attempt_status": "UNCHANGED",
+        "last_attempt_status": "OK",
         "latest": {
-          "period": "2026-12-17",
-          "value": 0.015334562500739701
+          "period": "2026-12-18",
+          "value": 0.014709871578268158
         },
         "level": "Högre index betyder mer finansiell stress",
         "level_text": "Högre index betyder mer finansiell stress",
         "max_age_days": 7,
-        "new_observations": 0,
+        "new_observations": 1,
         "note": "ECB:s nya CISS-metod. Nivån är inte en sannolikhet. Serien blandas inte med den äldre CISS-serien.",
         "provider": "Europeiska centralbanken",
-        "revised_observations": 0,
+        "revised_observations": 15,
         "source_url": "https://data.ecb.europa.eu/data/datasets/CISS",
         "status": "CURRENT",
         "unit": "index 0–1",
-        "verified_at": "2026-12-18T20:32:26.514823Z",
-        "vintage_id": "9bb5f711ff81713f825c1b8622544d7039e978b927fa40894673767b45b15fef"
+        "verified_at": "2026-12-21T21:16:03.114950Z",
+        "vintage_id": "ac9e6376ed1c1e534a23caa87eff26160775c6232a080d98524638f9c87d3197"
       },
       {
         "above": "Tryck över historiskt genomsnitt",
-        "age_days": 79,
+        "age_days": 82,
         "below": "Tryck under historiskt genomsnitt",
         "change": 0.08000000000000007,
         "compare_period": "2026-08",
@@ -245192,7 +245192,7 @@
         "vintage_id": "98aad77bbc4cedfe4c1c700531324b03f2c677d793e2d5e5fddeae92f61009ae"
       }
     ],
-    "generated_at": "2026-12-18T20:33:47.573712Z",
+    "generated_at": "2026-12-21T21:17:25.255389Z",
     "mode": "DESCRIPTIVE_LATEST_VINTAGE",
     "version": "context@1.0.1"
   },
@@ -245346,20 +245346,20 @@
       "failed_fetches": 25,
       "observation_vintages": 47472,
       "raw_artifacts": 96,
-      "successful_fetches": 3319,
-      "unchanged_fetches": 3241
+      "successful_fetches": 3338,
+      "unchanged_fetches": 3260
     },
-    "data_verified_at": "2026-12-18T20:31:50.983309Z",
+    "data_verified_at": "2026-12-21T21:15:20.513431Z",
     "freshness_policy": "Snapshot expires after 96 hours, including weekends; source periods are separate.",
-    "generated_at": "2026-12-18T20:33:47.573712Z",
+    "generated_at": "2026-12-21T21:17:25.255389Z",
     "mode": "STATIC_SNAPSHOT",
     "notice": "Analysstöd; inte individuell finansiell rådgivning.",
     "public_data": "derived_only",
     "schema_version": "2.2.0",
     "signal_engine_version": "2.0.0",
-    "snapshot_sha256": "55072259b7b92639ef196c241ff2eb544727bc20e169b9a204792a2cc3be562c",
+    "snapshot_sha256": "4fff9a6ae6ab1812fdebce2e210f2c677b1ae0e04f0c31da5dae2a5d54a7a764",
     "tda_quality_status": null,
-    "valid_until": "2026-12-22T20:33:47.573712Z"
+    "valid_until": "2026-12-25T21:17:25.255389Z"
   },
   "policy": {
     "id": "illustrative_standard",
@@ -400326,8 +400326,8 @@
   },
   "structure_research": {
     "affects_synthesis": false,
-    "data_age_days": 49,
-    "generated_at": "2026-12-18T20:33:47.573712Z",
+    "data_age_days": 52,
+    "generated_at": "2026-12-21T21:17:25.255389Z",
     "last_attempt_status": "OK",
     "latest": {
       "affects_synthesis": false,
