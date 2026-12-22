@@ -7,7 +7,7 @@
     {
       "contribution": 0.20575,
       "effective_weight": 0.4,
-      "id": 17047,
+      "id": 17053,
       "indicator_score": 0.514374,
       "label": "CLI USA",
       "original_weight": 0.4,
@@ -21,7 +21,7 @@
     {
       "contribution": 0.119524,
       "effective_weight": 0.3,
-      "id": 17048,
+      "id": 17054,
       "indicator_score": 0.398414,
       "label": "Business confidence USA",
       "original_weight": 0.3,
@@ -35,7 +35,7 @@
     {
       "contribution": -0.310181,
       "effective_weight": 0.3,
-      "id": 17049,
+      "id": 17055,
       "indicator_score": -1.033937,
       "label": "Consumer confidence USA",
       "original_weight": 0.3,

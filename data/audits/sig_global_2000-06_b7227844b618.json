@@ -7,7 +7,7 @@
     {
       "contribution": 0.469175,
       "effective_weight": 0.6,
-      "id": 9538,
+      "id": 9544,
       "indicator_score": 0.781958,
       "label": "CLI G20",
       "original_weight": 0.6,
@@ -21,7 +21,7 @@
     {
       "contribution": 0.048585,
       "effective_weight": 0.028571,
-      "id": 9542,
+      "id": 9548,
       "indicator_score": 1.70047,
       "label": "CLI DEU",
       "original_weight": 0.028571,
@@ -35,7 +35,7 @@
     {
       "contribution": 0.03717,
       "effective_weight": 0.028571,
-      "id": 9543,
+      "id": 9549,
       "indicator_score": 1.300949,
       "label": "CLI FRA",
       "original_weight": 0.028571,
@@ -49,7 +49,7 @@
     {
       "contribution": 0.021733,
       "effective_weight": 0.028571,
-      "id": 9544,
+      "id": 9550,
       "indicator_score": 0.760647,
       "label": "CLI ITA",
       "original_weight": 0.028571,
@@ -63,7 +63,7 @@
     {
       "contribution": 0.021069,
       "effective_weight": 0.028571,
-      "id": 9548,
+      "id": 9554,
       "indicator_score": 0.737422,
       "label": "CLI BRA",
       "original_weight": 0.028571,
@@ -77,7 +77,7 @@
     {
       "contribution": 0.019729,
       "effective_weight": 0.028571,
-      "id": 9550,
+      "id": 9556,
       "indicator_score": 0.690501,
       "label": "CLI MEX",
       "original_weight": 0.028571,
@@ -91,7 +91,7 @@
     {
       "contribution": 0.018183,
       "effective_weight": 0.028571,
-      "id": 9540,
+      "id": 9546,
       "indicator_score": 0.636407,
       "label": "CLI CAN",
       "original_weight": 0.028571,
@@ -105,7 +105,7 @@
     {
       "contribution": 0.017004,
       "effective_weight": 0.028571,
-      "id": 9541,
+      "id": 9547,
       "indicator_score": 0.595138,
       "label": "CLI GBR",
       "original_weight": 0.028571,
@@ -119,7 +119,7 @@
     {
       "contribution": 0.014116,
       "effective_weight": 0.028571,
-      "id": 9547,
+      "id": 9553,
       "indicator_score": 0.494056,
       "label": "CLI IND",
       "original_weight": 0.028571,
@@ -133,7 +133,7 @@
     {
       "contribution": 0.01037,
       "effective_weight": 0.028571,
-      "id": 9545,
+      "id": 9551,
       "indicator_score": 0.362943,
       "label": "CLI JPN",
       "original_weight": 0.028571,
@@ -147,7 +147,7 @@
     {
       "contribution": 0.005334,
       "effective_weight": 0.028571,
-      "id": 9552,
+      "id": 9558,
       "indicator_score": 0.186698,
       "label": "CLI ZAF",
       "original_weight": 0.028571,
@@ -161,7 +161,7 @@
     {
       "contribution": 0.004116,
       "effective_weight": 0.028571,
-      "id": 9549,
+      "id": 9555,
       "indicator_score": 0.144066,
       "label": "CLI KOR",
       "original_weight": 0.028571,
@@ -175,7 +175,7 @@
     {
       "contribution": 0.002605,
       "effective_weight": 0.028571,
-      "id": 9539,
+      "id": 9545,
       "indicator_score": 0.091179,
       "label": "CLI USA",
       "original_weight": 0.028571,
@@ -189,7 +189,7 @@
     {
       "contribution": -7.9e-05,
       "effective_weight": 0.028571,
-      "id": 9551,
+      "id": 9557,
       "indicator_score": -0.002761,
       "label": "CLI IDN",
       "original_weight": 0.028571,
@@ -203,7 +203,7 @@
     {
       "contribution": -0.006298,
       "effective_weight": 0.028571,
-      "id": 9546,
+      "id": 9552,
       "indicator_score": -0.220421,
       "label": "CLI CHN",
       "original_weight": 0.028571,

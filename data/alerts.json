@@ -1,202 +1,202 @@
 [
   {
-    "alert_id": "alert_fd18af139167",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Synthesis: NEUTRAL. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2000-06_433223298d8e"
-  },
-  {
-    "alert_id": "alert_faf878e2bcab",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "global",
+    "alert_id": "alert_fffa21fef108",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
     "event_type": "SIGNAL_UNAVAILABLE",
     "experimental": 0,
     "level": "CRITICAL",
-    "message": "Global: UNAVAILABLE. Global kan inte publiceras eftersom kritisk data saknas.",
-    "run_id": "sig_global_1997-01_121b47ddbc74"
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1996-03_a50b919dcf05"
   },
   {
-    "alert_id": "alert_faf468138f5c",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
+    "alert_id": "alert_ff5da43cbc3d",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
     "event_type": "STATE_CHANGED",
     "experimental": 0,
     "level": "INFO",
-    "message": "Synthesis: NEUTRAL. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2003-07_c6314b3f2d54"
+    "message": "Sweden: NEUTRAL. Kompositscore -0.05; tremånadersmomentum faller. Bredden är 40%.",
+    "run_id": "sig_sweden_2018-11_33dccb702653"
   },
   {
-    "alert_id": "alert_fad1206ceb18",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "global",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Global: NEUTRAL. Kompositscore -0.17; tremånadersmomentum stiger. Bredden är 43%.",
-    "run_id": "sig_global_2002-01_ed4944d08d8c"
-  },
-  {
-    "alert_id": "alert_fa39818cdd3b",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "global",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Global: NEUTRAL. Kompositscore 0.33; tremånadersmomentum faller. Bredden är 86%.",
-    "run_id": "sig_global_2010-05_1e4e33f74b0f"
-  },
-  {
-    "alert_id": "alert_f658c36db271",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "global",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Global: NEUTRAL. Kompositscore 0.40; tremånadersmomentum faller. Bredden är 86%.",
-    "run_id": "sig_global_2021-09_fa2c010229c0"
-  },
-  {
-    "alert_id": "alert_f61dca17b306",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "global",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Global: DEFENSIVE. Kompositscore -0.76; tremånadersmomentum faller. Bredden är 14%.",
-    "run_id": "sig_global_2002-09_ef2690083f7a"
-  },
-  {
-    "alert_id": "alert_f31780e60393",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Synthesis: RISK_ON. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2017-10_8f0ce9ca63a7"
-  },
-  {
-    "alert_id": "alert_f2de9945d149",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
-    "event_type": "SIGNAL_UNAVAILABLE",
-    "experimental": 0,
-    "level": "CRITICAL",
-    "message": "Synthesis: UNAVAILABLE. Kritisk domän saknas: sweden",
-    "run_id": "sig_synthesis_1999-01_7ec19a1fc8bb"
-  },
-  {
-    "alert_id": "alert_f1b50345cdb6",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Synthesis: NEUTRAL. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2007-10_12f0206dc777"
-  },
-  {
-    "alert_id": "alert_f02449a710f3",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Synthesis: RISK_OFF. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2008-09_c36ce6ebe57e"
-  },
-  {
-    "alert_id": "alert_ef45bf3cd9b5",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "global",
-    "event_type": "SIGNAL_UNAVAILABLE",
-    "experimental": 0,
-    "level": "CRITICAL",
-    "message": "Global: UNAVAILABLE. Global kan inte publiceras eftersom kritisk data saknas.",
-    "run_id": "sig_global_1997-06_b880949da846"
-  },
-  {
-    "alert_id": "alert_ee8274162628",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "global",
-    "event_type": "SIGNAL_UNAVAILABLE",
-    "experimental": 0,
-    "level": "CRITICAL",
-    "message": "Global: UNAVAILABLE. Global kan inte publiceras eftersom kritisk data saknas.",
-    "run_id": "sig_global_1996-07_36f30e58ef07"
-  },
-  {
-    "alert_id": "alert_ed53f9de10f0",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Synthesis: NEUTRAL. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2010-04_45316cb96cc6"
-  },
-  {
-    "alert_id": "alert_ed0605800ca4",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
-    "event_type": "STATE_CHANGED",
-    "experimental": 0,
-    "level": "INFO",
-    "message": "Synthesis: RISK_ON. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2016-12_26137e82853b"
-  },
-  {
-    "alert_id": "alert_ec158ec3ee1d",
-    "created_at": "2026-12-08T02:29:21.290570Z",
+    "alert_id": "alert_f8dc8506c5ad",
+    "created_at": "2026-12-22T19:34:19.277184Z",
     "domain_id": "synthesis",
     "event_type": "STATE_CHANGED",
     "experimental": 0,
     "level": "INFO",
     "message": "Synthesis: DEFENSIVE. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2001-01_ec0ae9fe32bc"
+    "run_id": "sig_synthesis_2023-11_c6b9002ff340"
   },
   {
-    "alert_id": "alert_e84a56e508d1",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
-    "event_type": "QUALITY_DEGRADED",
-    "experimental": 0,
-    "level": "WARNING",
-    "message": "Synthesis: RISK_ON. Omnormaliserad syntes; föråldrad eller bortfallen domän",
-    "run_id": "sig_synthesis_1999-04_3b7aa38bdcd7"
-  },
-  {
-    "alert_id": "alert_e8450ccfaa15",
-    "created_at": "2026-12-08T02:29:21.290570Z",
-    "domain_id": "synthesis",
+    "alert_id": "alert_f87cd62c3025",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
     "event_type": "STATE_CHANGED",
     "experimental": 0,
     "level": "INFO",
-    "message": "Synthesis: DEFENSIVE. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2009-04_beeb74d41ded"
+    "message": "Sweden: RISK_ON. Kompositscore 0.71; tremånadersmomentum stiger. Bredden är 60%.",
+    "run_id": "sig_sweden_2021-03_07deaa27c2ff"
   },
   {
-    "alert_id": "alert_e76001389cac",
-    "created_at": "2026-12-08T02:29:21.290570Z",
+    "alert_id": "alert_f6edab71381c",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "SIGNAL_UNAVAILABLE",
+    "experimental": 0,
+    "level": "CRITICAL",
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1996-11_36eaef654576"
+  },
+  {
+    "alert_id": "alert_f3675c0d7f22",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "STATE_CHANGED",
+    "experimental": 0,
+    "level": "INFO",
+    "message": "Sweden: RISK_ON. Kompositscore 0.52; tremånadersmomentum stiger. Bredden är 80%.",
+    "run_id": "sig_sweden_2026-08_50129acdbb8c"
+  },
+  {
+    "alert_id": "alert_f03e8cd5d11f",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "SIGNAL_UNAVAILABLE",
+    "experimental": 0,
+    "level": "CRITICAL",
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1999-01_0dfeaaa1ff5c"
+  },
+  {
+    "alert_id": "alert_eeec3c41545c",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "SIGNAL_UNAVAILABLE",
+    "experimental": 0,
+    "level": "CRITICAL",
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1996-10_29f7791d6cc8"
+  },
+  {
+    "alert_id": "alert_ec2717f33aa8",
+    "created_at": "2026-12-22T19:34:19.277184Z",
     "domain_id": "synthesis",
     "event_type": "STATE_CHANGED",
     "experimental": 0,
     "level": "INFO",
     "message": "Synthesis: NEUTRAL. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2024-01_71f286e2de43"
+    "run_id": "sig_synthesis_2010-04_a4849e373d8e"
   },
   {
-    "alert_id": "alert_e72c305ebff5",
-    "created_at": "2026-12-08T02:29:21.290570Z",
+    "alert_id": "alert_eb6c958c2590",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "SIGNAL_UNAVAILABLE",
+    "experimental": 0,
+    "level": "CRITICAL",
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1996-06_d96b62ae18ed"
+  },
+  {
+    "alert_id": "alert_eb65217022a4",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "SIGNAL_UNAVAILABLE",
+    "experimental": 0,
+    "level": "CRITICAL",
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1996-12_58c4a3545db8"
+  },
+  {
+    "alert_id": "alert_ea9094f060a6",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "synthesis",
+    "event_type": "STATE_CHANGED",
+    "experimental": 0,
+    "level": "INFO",
+    "message": "Synthesis: NEUTRAL. Viktad syntes av tre kontinuerliga domänscore",
+    "run_id": "sig_synthesis_2011-12_bcfe2bd52946"
+  },
+  {
+    "alert_id": "alert_e4ef8189967e",
+    "created_at": "2026-12-22T19:34:19.277184Z",
     "domain_id": "synthesis",
     "event_type": "STATE_CHANGED",
     "experimental": 0,
     "level": "INFO",
     "message": "Synthesis: DEFENSIVE. Viktad syntes av tre kontinuerliga domänscore",
-    "run_id": "sig_synthesis_2011-09_7628f6fba6d5"
+    "run_id": "sig_synthesis_2019-09_903c65ec85d8"
+  },
+  {
+    "alert_id": "alert_e46d67dace09",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "STATE_CHANGED",
+    "experimental": 0,
+    "level": "INFO",
+    "message": "Sweden: NEUTRAL. Kompositscore 0.38; tremånadersmomentum faller. Bredden är 80%.",
+    "run_id": "sig_sweden_2000-10_2f335a8d5538"
+  },
+  {
+    "alert_id": "alert_e44760a1d6ee",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "synthesis",
+    "event_type": "STATE_CHANGED",
+    "experimental": 0,
+    "level": "INFO",
+    "message": "Synthesis: NEUTRAL. Viktad syntes av tre kontinuerliga domänscore",
+    "run_id": "sig_synthesis_2011-12_8ca9ad16a55e"
+  },
+  {
+    "alert_id": "alert_e38bdb8411b8",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "SIGNAL_UNAVAILABLE",
+    "experimental": 0,
+    "level": "CRITICAL",
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1999-09_d50ca9fd71b5"
+  },
+  {
+    "alert_id": "alert_de15b22bfcb0",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "SIGNAL_UNAVAILABLE",
+    "experimental": 0,
+    "level": "CRITICAL",
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1997-03_a08310d9a8e1"
+  },
+  {
+    "alert_id": "alert_ddcfdff05668",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "synthesis",
+    "event_type": "STATE_CHANGED",
+    "experimental": 0,
+    "level": "INFO",
+    "message": "Synthesis: DEFENSIVE. Viktad syntes av tre kontinuerliga domänscore",
+    "run_id": "sig_synthesis_2000-12_5e657992730f"
+  },
+  {
+    "alert_id": "alert_d9b126933ac5",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "synthesis",
+    "event_type": "STATE_CHANGED",
+    "experimental": 0,
+    "level": "INFO",
+    "message": "Synthesis: DEFENSIVE. Viktad syntes av tre kontinuerliga domänscore",
+    "run_id": "sig_synthesis_2002-08_dbc1be042852"
+  },
+  {
+    "alert_id": "alert_d76845051600",
+    "created_at": "2026-12-22T19:34:19.277184Z",
+    "domain_id": "sweden",
+    "event_type": "SIGNAL_UNAVAILABLE",
+    "experimental": 0,
+    "level": "CRITICAL",
+    "message": "Sweden: UNAVAILABLE. Sweden kan inte publiceras eftersom kritisk data saknas.",
+    "run_id": "sig_sweden_1998-09_fb8717f6eee8"
   }
 ]
