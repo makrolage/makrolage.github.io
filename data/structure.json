@@ -1,7 +1,7 @@
 {
   "affects_synthesis": false,
-  "data_age_days": 55,
-  "generated_at": "2026-12-24T21:20:31.271425Z",
+  "data_age_days": 56,
+  "generated_at": "2026-12-25T18:58:25.124335Z",
   "last_attempt_status": "OK",
   "latest": {
     "affects_synthesis": false,
@@ -46,7 +46,7 @@
     },
     "previous_window_end": "2026-10-02",
     "quality_status": "RESEARCH",
-    "source_observed_at": "2026-12-18T13:59:13.927292Z",
+    "source_observed_at": "2026-12-25T14:51:48.261799Z",
     "source_sha256": "40f34cf571d1f6ae4aed9474ef4445adfdd06a34f6bd826b5830853d50d68353",
     "source_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_49_ind_port.html",
     "stress_probability": null,
