@@ -3,7 +3,7 @@
   "cards": [
     {
       "above": "BNP ökade under månaden",
-      "age_days": 58,
+      "age_days": 59,
       "below": "BNP minskade under månaden",
       "change": 0.29999999999999993,
       "change_unit": "procentenheter",
@@ -29,12 +29,12 @@
       "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR9999__NR9999A/NR9999ENS2010BNPIndN/",
       "status": "CURRENT",
       "unit": "% mot föregående månad",
-      "verified_at": "2026-12-28T22:54:13.901661Z",
+      "verified_at": "2026-12-29T00:37:58.815132Z",
       "vintage_id": "a721df9e7da810fa281d97877e0ad368a3a6bea0420ee3914903bced9d7e9e00"
     },
     {
       "above": "Aktivitet över historiskt genomsnitt",
-      "age_days": 9,
+      "age_days": 10,
       "below": "Aktivitet under historiskt genomsnitt",
       "change": 0.20045291634532011,
       "compare_period": "2026-11-21",
@@ -59,12 +59,12 @@
       "source_url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ads",
       "status": "CURRENT",
       "unit": "index, genomsnitt 0",
-      "verified_at": "2026-12-28T22:54:15.111009Z",
+      "verified_at": "2026-12-29T00:38:00.417397Z",
       "vintage_id": "98357e09533875ed947861cf6465f08a7cdf70f6fe7f7f0b07aabe1ede4a2bc8"
     },
     {
       "above": "Stramare än genomsnittet",
-      "age_days": 10,
+      "age_days": 11,
       "below": "Lättare än genomsnittet",
       "change": -0.01100000000000001,
       "compare_period": "2026-11-20",
@@ -89,12 +89,12 @@
       "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
       "status": "CURRENT",
       "unit": "index, genomsnitt 0",
-      "verified_at": "2026-12-28T22:54:15.456902Z",
+      "verified_at": "2026-12-29T00:38:00.901600Z",
       "vintage_id": "9d03f5f8da6fb171f841b8a6f2c1f0dfc7cd6dcdfd377c2f2a52270b7f6a52de"
     },
     {
       "above": "Stramare än väntat givet ekonomin",
-      "age_days": 10,
+      "age_days": 11,
       "below": "Lättare än väntat givet ekonomin",
       "change": 0.007000000000000006,
       "compare_period": "2026-11-20",
@@ -119,12 +119,12 @@
       "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
       "status": "CURRENT",
       "unit": "justerat index",
-      "verified_at": "2026-12-28T22:54:15.456902Z",
+      "verified_at": "2026-12-29T00:38:00.901600Z",
       "vintage_id": "9d03f5f8da6fb171f841b8a6f2c1f0dfc7cd6dcdfd377c2f2a52270b7f6a52de"
     },
     {
       "above": "Inflation över 2 procent",
-      "age_days": 28,
+      "age_days": 29,
       "below": "Inflation under 2 procent",
       "change": 0.7999999999999998,
       "change_unit": "procentenheter",
@@ -151,11 +151,11 @@
       "source_url": "https://www.scb.se/PR0101",
       "status": "CURRENT",
       "unit": "% mot samma månad föregående år",
-      "verified_at": "2026-12-28T22:54:17.324465Z",
+      "verified_at": "2026-12-29T00:38:03.249508Z",
       "vintage_id": "8f3c8e8cfa4b93b468cc2302f7ef440560892589c35285f4c3e6f9cb0e01ddba"
     },
     {
-      "age_days": 5,
+      "age_days": 6,
       "change": 0.07399999999999984,
       "change_unit": "procentenheter",
       "compare_period": "2026-11-25",
@@ -181,11 +181,11 @@
       "source_url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/",
       "status": "CURRENT",
       "unit": "%",
-      "verified_at": "2026-12-28T22:54:18.696570Z",
+      "verified_at": "2026-12-29T00:38:04.641870Z",
       "vintage_id": "f419518a98e89b119e88e16c5385ecd056bcc92e812b218ea7370deb973d0fad"
     },
     {
-      "age_days": 0,
+      "age_days": 1,
       "change": 0.0015000000000000568,
       "change_unit": "SEK",
       "compare_period": "2026-11-30",
@@ -196,7 +196,7 @@
       "id": "sweden_fx",
       "label": "Sverige · EUR/SEK",
       "lag": 28,
-      "last_attempt_status": "OK",
+      "last_attempt_status": "UNCHANGED",
       "latest": {
         "period": "2026-12-28",
         "value": 11.2335
@@ -204,18 +204,18 @@
       "level": "Högre kurs betyder svagare krona mot euron",
       "level_text": "Högre kurs betyder svagare krona mot euron",
       "max_age_days": 7,
-      "new_observations": 1,
+      "new_observations": 0,
       "note": "Indikativ valutakurs, inte transaktionskurs. Förändringen är Makroläges egen beräkning. Kronans rörelse har olika betydelse för olika sektorer.",
       "provider": "Sveriges riksbank",
       "revised_observations": 0,
       "source_url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/",
       "status": "CURRENT",
       "unit": "SEK per EUR",
-      "verified_at": "2026-12-28T22:54:19.745947Z",
+      "verified_at": "2026-12-29T00:38:05.736366Z",
       "vintage_id": "3161b94325296c1c61a34e7493b407e9c5674aba33da09c2ff17ea00ca09937f"
     },
     {
-      "age_days": 3,
+      "age_days": 4,
       "change": -0.026821883855084314,
       "compare_period": "2026-11-27",
       "dimension": "Finansiell stress",
@@ -225,7 +225,7 @@
       "id": "euro_stress",
       "label": "Euroområdet · NEW CISS",
       "lag": 28,
-      "last_attempt_status": "OK",
+      "last_attempt_status": "UNCHANGED",
       "latest": {
         "period": "2026-12-25",
         "value": 0.012554489129403384
@@ -233,19 +233,19 @@
       "level": "Högre index betyder mer finansiell stress",
       "level_text": "Högre index betyder mer finansiell stress",
       "max_age_days": 7,
-      "new_observations": 5,
+      "new_observations": 0,
       "note": "ECB:s nya CISS-metod. Nivån är inte en sannolikhet. Serien blandas inte med den äldre CISS-serien.",
       "provider": "Europeiska centralbanken",
-      "revised_observations": 11,
+      "revised_observations": 0,
       "source_url": "https://data.ecb.europa.eu/data/datasets/CISS",
       "status": "CURRENT",
       "unit": "index 0–1",
-      "verified_at": "2026-12-28T22:54:22.535997Z",
+      "verified_at": "2026-12-29T00:38:12.363020Z",
       "vintage_id": "ff2d70a727b910763ef95e02cdfb26d4350ff88285b0582dda7af36ac188cfd1"
     },
     {
       "above": "Tryck över historiskt genomsnitt",
-      "age_days": 89,
+      "age_days": 90,
       "below": "Tryck under historiskt genomsnitt",
       "change": 0.08000000000000007,
       "compare_period": "2026-08",
@@ -274,7 +274,7 @@
       "vintage_id": "98aad77bbc4cedfe4c1c700531324b03f2c677d793e2d5e5fddeae92f61009ae"
     }
   ],
-  "generated_at": "2026-12-28T22:55:13.910787Z",
+  "generated_at": "2026-12-29T00:39:28.302671Z",
   "mode": "DESCRIPTIVE_LATEST_VINTAGE",
   "version": "context@1.0.1"
 }
