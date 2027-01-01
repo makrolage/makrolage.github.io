@@ -3,7 +3,7 @@
   "cards": [
     {
       "above": "BNP ökade under månaden",
-      "age_days": 61,
+      "age_days": 62,
       "below": "BNP minskade under månaden",
       "change": 0.29999999999999993,
       "change_unit": "procentenheter",
@@ -29,12 +29,12 @@
       "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR9999__NR9999A/NR9999ENS2010BNPIndN/",
       "status": "CURRENT",
       "unit": "% mot föregående månad",
-      "verified_at": "2026-12-31T21:52:36.456288Z",
+      "verified_at": "2027-01-01T20:20:13.967050Z",
       "vintage_id": "a721df9e7da810fa281d97877e0ad368a3a6bea0420ee3914903bced9d7e9e00"
     },
     {
       "above": "Aktivitet över historiskt genomsnitt",
-      "age_days": 5,
+      "age_days": 6,
       "below": "Aktivitet under historiskt genomsnitt",
       "change": 0.16691165073458356,
       "compare_period": "2026-11-28",
@@ -59,12 +59,12 @@
       "source_url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ads",
       "status": "CURRENT",
       "unit": "index, genomsnitt 0",
-      "verified_at": "2026-12-31T21:52:37.969879Z",
+      "verified_at": "2027-01-01T20:20:15.490174Z",
       "vintage_id": "939fe6585a38713204a8f4514283619d048c1ffca6438283f8b56b2bd6cae026"
     },
     {
       "above": "Stramare än genomsnittet",
-      "age_days": 6,
+      "age_days": 7,
       "below": "Lättare än genomsnittet",
       "change": -0.03400000000000003,
       "compare_period": "2026-11-27",
@@ -89,12 +89,12 @@
       "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
       "status": "CURRENT",
       "unit": "index, genomsnitt 0",
-      "verified_at": "2026-12-31T21:52:38.220861Z",
+      "verified_at": "2027-01-01T20:20:16.113343Z",
       "vintage_id": "db15283cc0a0e7c84bc4867464965a09a700b336f6c3a9bc172e9681413822b8"
     },
     {
       "above": "Stramare än väntat givet ekonomin",
-      "age_days": 6,
+      "age_days": 7,
       "below": "Lättare än väntat givet ekonomin",
       "change": -0.01899999999999996,
       "compare_period": "2026-11-27",
@@ -119,12 +119,12 @@
       "source_url": "https://www.chicagofed.org/research/data/nfci/current-data",
       "status": "CURRENT",
       "unit": "justerat index",
-      "verified_at": "2026-12-31T21:52:38.220861Z",
+      "verified_at": "2027-01-01T20:20:16.113343Z",
       "vintage_id": "db15283cc0a0e7c84bc4867464965a09a700b336f6c3a9bc172e9681413822b8"
     },
     {
       "above": "Inflation över 2 procent",
-      "age_days": 31,
+      "age_days": 32,
       "below": "Inflation under 2 procent",
       "change": 0.7999999999999998,
       "change_unit": "procentenheter",
@@ -151,11 +151,11 @@
       "source_url": "https://www.scb.se/PR0101",
       "status": "CURRENT",
       "unit": "% mot samma månad föregående år",
-      "verified_at": "2026-12-31T21:52:39.869988Z",
+      "verified_at": "2027-01-01T20:20:17.511504Z",
       "vintage_id": "8f3c8e8cfa4b93b468cc2302f7ef440560892589c35285f4c3e6f9cb0e01ddba"
     },
     {
-      "age_days": 1,
+      "age_days": 2,
       "change": 0.004999999999999893,
       "change_unit": "procentenheter",
       "compare_period": "2026-12-02",
@@ -181,11 +181,11 @@
       "source_url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/",
       "status": "CURRENT",
       "unit": "%",
-      "verified_at": "2026-12-31T21:52:41.871568Z",
+      "verified_at": "2027-01-01T20:20:19.144326Z",
       "vintage_id": "f02f5bb3fd7eec5bbeba3fff80180faeb522c1461843ede402371f1056ef305c"
     },
     {
-      "age_days": 1,
+      "age_days": 2,
       "change": 0.0045000000000001705,
       "change_unit": "SEK",
       "compare_period": "2026-12-02",
@@ -211,11 +211,11 @@
       "source_url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/",
       "status": "CURRENT",
       "unit": "SEK per EUR",
-      "verified_at": "2026-12-31T21:52:43.234293Z",
+      "verified_at": "2027-01-01T20:20:20.050112Z",
       "vintage_id": "609172e7ba339c487389c4f264d241d4be152c382bd96a9b78eaf75803ef6b36"
     },
     {
-      "age_days": 6,
+      "age_days": 7,
       "change": -0.026821883855084314,
       "compare_period": "2026-11-27",
       "dimension": "Finansiell stress",
@@ -240,12 +240,12 @@
       "source_url": "https://data.ecb.europa.eu/data/datasets/CISS",
       "status": "CURRENT",
       "unit": "index 0–1",
-      "verified_at": "2026-12-31T21:52:47.216479Z",
+      "verified_at": "2027-01-01T20:20:23.762861Z",
       "vintage_id": "ff2d70a727b910763ef95e02cdfb26d4350ff88285b0582dda7af36ac188cfd1"
     },
     {
       "above": "Tryck över historiskt genomsnitt",
-      "age_days": 92,
+      "age_days": 93,
       "below": "Tryck under historiskt genomsnitt",
       "change": 0.08000000000000007,
       "compare_period": "2026-08",
@@ -274,7 +274,7 @@
       "vintage_id": "98aad77bbc4cedfe4c1c700531324b03f2c677d793e2d5e5fddeae92f61009ae"
     }
   ],
-  "generated_at": "2026-12-31T21:53:58.696604Z",
+  "generated_at": "2027-01-01T20:21:37.477479Z",
   "mode": "DESCRIPTIVE_LATEST_VINTAGE",
   "version": "context@1.0.1"
 }
